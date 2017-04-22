@@ -24,11 +24,11 @@ More info
 * https://youtrack.jetbrains.com/issue/RUBY-19347 (via SSH ; rsync problem  & GEM_PATH problem)
 
 
-### Using SFTP
+### Using SFTP & Deployment configuration
 * [Adding SFTP deployment  & related remote sdk ](https://confluence.jetbrains.com/display/RUBYDEV/Configuring+Remote+Interpreters?desktop=true&macroName=unmigrated-inline-wiki-markup)
 
 ## Using SSH
-* [step by step instructions](https://www.jetbrains.com/help/ruby/2016.1/configuring-remote-interpreters-via-ssh.html)
+* [step by step instructions](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-ssh.html)
 
 This setup requires
 * adding a "deployment configuration" in Rubymine to keep source code in sync between Rubymine and the remote machine
@@ -49,4 +49,4 @@ Related Rubymine issues
 * [19352 - Using docker-compose: Can't add Docker SDK from existing container](https://youtrack.jetbrains.com/issue/RUBY-19352)
 * [18379 - Run and debug an app inside of a docker-compose service](https://youtrack.jetbrains.com/issue/RUBY-18379)
 
-Planned for 2017.2 ,~ July 2017  ( [roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup)
+Planned for 2017.2 ,~ July 2017  ( [roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup))
