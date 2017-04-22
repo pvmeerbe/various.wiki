@@ -39,10 +39,14 @@ This setup requires
 
 ## Using Docker and docker compose setup
 
-Currently only remote debugging with docker container is supported, docker-compose is not yet available...
-
 * [using docker container (Rubymine feature announcement)](https://blog.jetbrains.com/ruby/2017/02/rubymine-2017-1-eap-8-puppet-module-generation-docker-support/#comment-225513)
 * [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
+
+Currently only remote debugging with docker container is supported, **docker-compose is not yet available** .
+This is planned for release 2017.2 (July 2017)
+
+* [RubyMine Roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup))
+* [Changelogs](https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/85756803)
 
 Related Rubymine issues
 * [17791 - Ruby remote interpreter with Docker](https://youtrack.jetbrains.com/issue/RUBY-17791)
@@ -51,4 +55,5 @@ Related Rubymine issues
 * [19352 - Using docker-compose: Can't add Docker SDK from existing container](https://youtrack.jetbrains.com/issue/RUBY-19352)
 * [18379 - Run and debug an app inside of a docker-compose service](https://youtrack.jetbrains.com/issue/RUBY-18379)
 
-Planned for 2017.2 ,~ July 2017  ( [roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup))
+
+
