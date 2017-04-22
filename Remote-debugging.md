@@ -22,12 +22,13 @@ More info
 * https://youtrack.jetbrains.com/issue/RUBY-19347 (via SSH ; rsync problem  & GEM_PATH problem)
 
 
-### Using SFTP & Deployment configuration
+## Using SFTP & Deployment configuration
 * [step by step info](https://confluence.jetbrains.com/display/RUBYDEV/Configuring+Remote+Interpreters?desktop=true&macroName=unmigrated-inline-wiki-markup)
 
-### Using Vagrant
+## Using Vagrant
 * [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-vagrant.html)
-### Using SSH
+
+## Using SSH
 * [step by step instructions](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-ssh.html)
 
 This setup requires
@@ -35,7 +36,7 @@ This setup requires
 * an sshd server running on the remote machine
 * rsync to be installed on the remote machine AND on the machine running RubyMine, used to sync the SDK gems from the remote server to Rubymine( see https://youtrack.jetbrains.com/issue/RUBY-19347#u=1492700684969 & https://youtrack.jetbrains.com/issue/RUBY-18555#tab=History )
 
-### Using Docker and docker compose setup
+## Using Docker and docker compose setup
 
 * [using docker container (Rubymine feature announcement)](https://blog.jetbrains.com/ruby/2017/02/rubymine-2017-1-eap-8-puppet-module-generation-docker-support/#comment-225513)
 * [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
