@@ -52,7 +52,7 @@ From rubymine blog (2017.1) :
 
 This is planned for release 2017.2 (July 2017).
 
-* [RubyMine Roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup))
+* [RubyMine Roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup)
 * [Changelogs](https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/85756803)
 
 Related Rubymine issues
