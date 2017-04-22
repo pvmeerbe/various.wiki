@@ -44,9 +44,9 @@ This setup requires
 
 * [using docker container (Rubymine feature announcement)](https://blog.jetbrains.com/ruby/2017/02/rubymine-2017-1-eap-8-puppet-module-generation-docker-support/#comment-225513)
 * [step by step info](https://blog.jetbrains.com/ruby/2017/03/rubymine-2017-1-rc1-improved-docker-support/)
-* [detailed field info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
+* [RubyMine docs](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
 
-From rubymine blog (2017.1) : 
+From rubymine blog (10/3/2017 , version 2017.1) : 
 > Please note that RubyMine doesn’t support Docker Compose — уеt. We are planning to add it along with the ability to debug Ruby/Rails apps.
 
 
