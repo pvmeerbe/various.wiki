@@ -1,18 +1,16 @@
-# Rubymine remote debugging
-
 Remote debugging allows to use the Rubymine IDE to launch and debug a process/program running in another machine/container.
 
 This is possible using diffent setups:
 * manually starting a 'rdebug-ide' call on the remote machine  & link Rubymine by creating and launching a "Ruby remote debug" configuration
 * Adding a remote SDK in Rubymine & use the normal Run & debug configurations (currently possible via SSH/SFTP/Vagrant & docker container) 
 
-## Manually starting a 'rdebug-ide' call on the remote machine  & link Rubymine by creating and launching a "Ruby remote debug" configuration
+# Manually starting a 'rdebug-ide' call on the remote machine  & link Rubymine by creating and launching a "Ruby remote debug" configuration
 
 * [on a remote system](https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/59935568)
 * [using docker container](http://bzzt.io/posts/updated-running-the-rails-debugger-in-a-docker-container-using-rubymine-on-a-mac)
 * [ruby-debug-ide gem git repo](https://github.com/ruby-debug/ruby-debug-ide)
 
-## Using remote SDK
+# Using remote SDK
 
 Different methods are available for configuring a  remote SDK. 
 The default run and debug commands from Rubymine can be used once the remote SDK is configured.
@@ -29,7 +27,7 @@ More info
 
 ### Using Vagrant
 * [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-vagrant.html)
-## Using SSH
+### Using SSH
 * [step by step instructions](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-ssh.html)
 
 This setup requires
@@ -37,7 +35,7 @@ This setup requires
 * an sshd server running on the remote machine
 * rsync to be installed on the remote machine AND on the machine running RubyMine, used to sync the SDK gems from the remote server to Rubymine( see https://youtrack.jetbrains.com/issue/RUBY-19347#u=1492700684969 & https://youtrack.jetbrains.com/issue/RUBY-18555#tab=History )
 
-## Using Docker and docker compose setup
+### Using Docker and docker compose setup
 
 * [using docker container (Rubymine feature announcement)](https://blog.jetbrains.com/ruby/2017/02/rubymine-2017-1-eap-8-puppet-module-generation-docker-support/#comment-225513)
 * [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
