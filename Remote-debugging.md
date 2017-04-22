@@ -46,8 +46,11 @@ This setup requires
 * [step by step info](https://blog.jetbrains.com/ruby/2017/03/rubymine-2017-1-rc1-improved-docker-support/)
 * [detailed field info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
 
-Currently only remote debugging with docker container is supported, **docker-compose is not yet available** .
-This is planned for release 2017.2 (July 2017)
+From rubymine blog (2017.1) : 
+> Please note that RubyMine doesn’t support Docker Compose — уеt. We are planning to add it along with the ability to debug Ruby/Rails apps.
+
+
+This is planned for release 2017.2 (July 2017).
 
 * [RubyMine Roadmap](https://confluence.jetbrains.com/display/RUBYDEV/Development+Roadmap?desktop=true&macroName=unmigrated-wiki-markup))
 * [Changelogs](https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/85756803)
