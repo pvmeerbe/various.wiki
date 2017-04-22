@@ -1,4 +1,4 @@
-This page lists useful setups and howto's when using Rubymine
+This page lists useful setups and howto's when using RubyMine
 
 ## Setups
 * [[Remote debugging]]
