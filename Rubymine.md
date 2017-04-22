@@ -1,5 +1,3 @@
-# Rubymine topics
-
 This page lists useful setups and howto's when using Rubymine
 
 ## Setups
