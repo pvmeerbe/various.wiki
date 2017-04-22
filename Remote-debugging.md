@@ -19,11 +19,21 @@ This setup requires
 Different methods are available for configuring a  remote SDK. 
 The default run and debug commands from Rubymine can be used once the remote SDK is configured.
 
+## local gems with bundle
 Problems have been reported related to user (bundle gems) not being available in the added remote SDK. Rubymine uses the "gem environment gempath" call to detect remote gems to sync. Make sure the bundle gems directory is shown here. This can be achieved by ensuring a _**GEM_PATH**_ environment variable is set ( special attention is required when SSH is used as remote SDK, add env variable in .bashrc). 
 
 More info 
 * https://youtrack.jetbrains.com/issue/RUBY-17791#comment=27-1957406 (via docker-compose; GEM_PATH problem)
 * https://youtrack.jetbrains.com/issue/RUBY-19347 (via SSH ; rsync problem  & GEM_PATH problem)
+
+## Rsync to keep local copy and remote gemset in sync
+As of RubyMine 2016.3 rsync is used to speed up syncing of the gemset local copy. This requires
+* rsync to be installed on the machine running RubyMine
+* rsync to be installed on the remote machine
+
+More information:
+* [announcement](https://blog.jetbrains.com/ruby/2016/09/rubymine-2016-3-eap-is-open/)
+* [detailed info](https://confluence.jetbrains.com/display/RUBYDEV/Faster+Remote+Gem+Downloading+with+Rsync)
 
 
 ## Using SFTP & Deployment configuration
