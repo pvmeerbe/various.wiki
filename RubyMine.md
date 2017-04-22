@@ -1,5 +1,5 @@
 This page lists useful setups and howto's when using RubyMine
 
 ## Setups
-* [[RubyMine - Remote debugging]]
+* [[Remote debugging|RubyMine - Remote debugging]]
 * [[Docker & docker-compose integration]]
