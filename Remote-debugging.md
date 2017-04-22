@@ -42,7 +42,7 @@ This setup requires
 Currently only remote debugging with docker container is supported, docker-compose is not yet available...
 
 * [using docker container (Rubymine feature announcement)](https://blog.jetbrains.com/ruby/2017/02/rubymine-2017-1-eap-8-puppet-module-generation-docker-support/#comment-225513)
-
+* [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-docker.html)
 
 Related Rubymine issues
 * [17791 - Ruby remote interpreter with Docker](https://youtrack.jetbrains.com/issue/RUBY-17791)
