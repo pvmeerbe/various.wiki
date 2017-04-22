@@ -25,8 +25,10 @@ More info
 
 
 ### Using SFTP & Deployment configuration
-* [Adding SFTP deployment  & related remote sdk ](https://confluence.jetbrains.com/display/RUBYDEV/Configuring+Remote+Interpreters?desktop=true&macroName=unmigrated-inline-wiki-markup)
+* [step by step info](https://confluence.jetbrains.com/display/RUBYDEV/Configuring+Remote+Interpreters?desktop=true&macroName=unmigrated-inline-wiki-markup)
 
+### Using Vagrant
+* [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-vagrant.html)
 ## Using SSH
 * [step by step instructions](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-ssh.html)
 
