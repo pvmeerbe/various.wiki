@@ -1,4 +1,3 @@
-# Docker & docker compose integration
 Rubymine currently supports
 * listing and launching docker containers  from within IDE
 * use docker-compose files from within IDE
