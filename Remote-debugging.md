@@ -4,7 +4,7 @@
 Remote debugging allows to use the Rubymine IDE to launch and debug a process/program running in another machine/container
 
 ## Using remote-ide gem
-* 
+* [manually running rdebug-ide] (https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/59935568)
 
 ## Using Deployment - Remote Host Access ( SFTP )
 * [Adding SFTP deployment  & related remote sdk ](https://confluence.jetbrains.com/display/RUBYDEV/Configuring+Remote+Interpreters?desktop=true&macroName=unmigrated-inline-wiki-markup)
