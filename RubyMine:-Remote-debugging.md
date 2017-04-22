@@ -40,7 +40,7 @@ More information:
 
 ## Using SFTP & RubyMine Deployment configuration
 * [step by step info](https://confluence.jetbrains.com/display/RUBYDEV/Configuring+Remote+Interpreters?desktop=true&macroName=unmigrated-inline-wiki-markup)
-
+* [another step by step info](https://coderwall.com/p/uqgy6g/rubymine-6-0-remote-ruby-sdk-debugging)
 ## Using Vagrant
 * [step by step info](https://www.jetbrains.com/help/ruby/2017.1/configuring-remote-interpreters-via-vagrant.html)
 
