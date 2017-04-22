@@ -1,14 +1,18 @@
 Remote debugging allows to use the Rubymine IDE to launch and debug a process/program running in another machine/container.
 
 This is possible using diffent setups:
-* manually starting a 'rdebug-ide' call on the remote machine  & link Rubymine by creating and launching a "Ruby remote debug" configuration
+* Directly using 'rdebug-ide' gem on remote machine in combination with the "Ruby remote debug" RubyMine configuration
 * Adding a remote SDK in Rubymine & use the normal Run & debug configurations (currently possible via SSH/SFTP/Vagrant & docker container) 
 
-# Manually starting a 'rdebug-ide' call on the remote machine  & link Rubymine by creating and launching a "Ruby remote debug" configuration
+# Directly using 'rdebug-ide' 
 
-* [on a remote system](https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/59935568)
-* [using docker container](http://bzzt.io/posts/updated-running-the-rails-debugger-in-a-docker-container-using-rubymine-on-a-mac)
-* [ruby-debug-ide gem git repo](https://github.com/ruby-debug/ruby-debug-ide)
+This setup requires
+1. Include the [ruby-debug-ide](https://github.com/ruby-debug/ruby-debug-ide) gem into the  rails repository
+1. Manually starting a 'rdebug-ide' call on the remote machine
+1. link Rubymine by creating and launching a "Ruby remote debug" configuration
+
+* [step by step info on a remote system](https://confluence.jetbrains.com/plugins/servlet/mobile#content/view/59935568)
+* [step by step info using docker container](http://bzzt.io/posts/updated-running-the-rails-debugger-in-a-docker-container-using-rubymine-on-a-mac)
 
 # Using remote SDK
 
