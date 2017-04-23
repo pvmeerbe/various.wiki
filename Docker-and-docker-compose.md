@@ -1,9 +1,11 @@
 # Useful links
 
 ## Docker
+* [Getting started](https://docs.docker.com/get-started/)
+* [User Guide](https://docs.docker.com/engine/userguide/)
 * [Dockerfile best practices](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/#sort-multi-line-arguments)
-* [Working with docker networks](https://docs.docker.com/engine/userguide/networking/work-with-networks/)
 * [Docker cheat sheet](https://github.com/zwadderich/docker-cheat-sheet)
+* [Working with docker networks](https://docs.docker.com/engine/userguide/networking/work-with-networks/)
 
 ## Docker-compose
 * [User Guide](https://docs.docker.com/compose/)
